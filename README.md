@@ -25,8 +25,6 @@ Two large areas only (not suburbs); ERP is an estimate; the period includes COVI
 ## Dashboard
 ![Dashboard](Darebin-Dashboard-2020-2025pbix.pdf)
 
-## Dashboard
-
 A one-page Power BI dashboard answering one question: **"Who will Darebin need to serve?"** Built so a non-technical manager gets the main message in seconds, then can explore by region and year.
 
 ![Dashboard](dashboard.png)
