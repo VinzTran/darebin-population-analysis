@@ -23,4 +23,4 @@ ABS Data by region, Estimated Resident Population (30 June), Darebin North and D
 Two large areas only (not suburbs); ERP is an estimate; the period includes COVID; shows what changed, not why.
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Darebin-Dashboard-2020-2025pbix.pdf)
