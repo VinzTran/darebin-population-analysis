@@ -27,8 +27,6 @@ Two large areas only (not suburbs); ERP is an estimate; the period includes COVI
 
 A one-page Power BI dashboard answering one question: **"Who will Darebin need to serve?"** Built so a non-technical manager gets the main message in seconds, then can explore by region and year.
 
-![Dashboard](dashboard.png)
-
 ### Features
 - Dynamic title and KPI cards that update with the selected region and year
 - KPIs with context: total population, share aged 65+ ("about 1 in 7"), growth since 2020 ("+5,440 people")
